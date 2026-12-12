@@ -29,7 +29,7 @@
 
 用任意一个支持 Modrinth 整合包（`.mrpack`）的启动器导入即可，模组会从 Modrinth 官方地址自动下载并校验：
 
-- **PCL2 / PCL CE**：「下载 → 整合包 → 导入整合包」，选 `.mrpack`。
+- **PCL2 / PCL CE**：点「版本选择」，左栏「导入整合包」，选 `.mrpack`；也可以直接把文件拖进 PCL 窗口。
 - **HMCL**：「添加游戏 → 导入整合包」。
 - **Prism Launcher**：「添加实例 → 导入」。
 - **Modrinth App**：「Add instance → From file」。
