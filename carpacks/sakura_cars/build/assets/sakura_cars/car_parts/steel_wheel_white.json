@@ -1,0 +1,11 @@
+{
+  "wheel": {
+    "model": "sakura_cars:models/entity/steel_wheel.obj",
+    "texture": "sakura_cars:textures/entity/steel_wheel_white.png",
+    "scale": [
+      0.72,
+      1.0,
+      1.0
+    ]
+  }
+}

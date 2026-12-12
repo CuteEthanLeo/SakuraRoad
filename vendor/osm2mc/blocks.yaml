@@ -1,0 +1,126 @@
+# 全部城市共用的方块、配色、密度与默认高度（SPEC：代码里不得出现硬编码的方块名，一律走这里）。
+# 每个方块状态启动时都会和 1.21.8 客户端 jar 的 blockstates 核对。
+# 加权表的写法是 {方块: 权重}；按「种子 + OSM id + 用途」确定性地抽取。
+
+floor_height: 4            # FLOOR_H：高度估算（levels × FLOOR_H）和立面节奏共用，全项目只有这一个楼层高
+max_building_height: 703   # 767 - 64，超过的截断并在 landmarks.csv 备注
+min_area_m2: 4             # 小于它的碎片丢弃
+
+default_heights:           # 米；没有 height、也没有 building:levels 时按 building=* 取值，没列出的类型用 yes
+  residential: 12
+  apartments: 20
+  commercial: 16
+  office: 16
+  retail: 8
+  industrial: 10
+  garage: 4
+  shed: 4
+  "yes": 12               # 带引号：YAML 会把裸的 yes 当成布尔值
+
+world:                     # 超平坦地层，与 level.dat 的生成器设置一致
+  bedrock: minecraft:bedrock
+  stone: minecraft:stone
+  grass: minecraft:grass_block[snowy=false]
+  biome: minecraft:plains
+
+ground:
+  default_paving: {minecraft:stone: 1, minecraft:andesite: 1}   # bbox 内既非道路也非绿地的地块
+  road:                    # 车行道，按城市 config 的 road_material 选
+    gray: minecraft:gray_concrete
+    black: minecraft:black_concrete
+  sidewalk: minecraft:smooth_stone
+  rail_bed: minecraft:gravel
+  rail: minecraft:rail     # shape 由代码按相邻格计算
+  green: minecraft:grass_block[snowy=false]
+  pier: minecraft:smooth_stone
+  under_building: minecraft:stone
+
+roads:
+  lane_width: 3.5          # 没有 width 时用 lanes × 3.5
+  sidewalk_width: 2
+  default_width:           # 米；_link 按主类取值
+    motorway: 12
+    trunk: 10
+    primary: 10
+    secondary: 8
+    tertiary: 7
+    residential: 6
+    unclassified: 6
+    living_street: 6
+    road: 6
+    service: 4
+    footway: 2
+    path: 2
+    pedestrian: 2
+    steps: 2
+    cycleway: 2
+  pedestrian: [footway, path, pedestrian, steps, cycleway]   # 步行类：本身铺人行道材质，两侧不再外扩
+  no_sidewalk: [motorway, motorway_link, service]            # 车行道里两侧不外扩人行道的（第 0 步确认）
+
+water:
+  block: minecraft:water[level=0]
+  floor: minecraft:deepslate[axis=y]
+
+buildings:
+  tall:                    # ≥ 60 m：双层墙，外层玻璃 + 内层深色，每层一条混凝土楼层线
+    min_height: 60
+    outer_glass: {minecraft:light_gray_stained_glass: 1, minecraft:glass: 1, minecraft:light_blue_stained_glass: 1}
+    inner: {minecraft:gray_concrete: 1, minecraft:black_concrete: 1}
+    floor_band: {minecraft:light_gray_concrete: 2, minecraft:gray_concrete: 1, minecraft:white_concrete: 1}
+    light_row: 2           # 每层 4 格里光源所在的格（0 是楼层线那格）
+  mid:                     # 15–60 m：混凝土 / 石砖 / 砖墙，每层一条窗带
+    min_height: 15
+    wall: {minecraft:light_gray_concrete: 2, minecraft:stone_bricks: 2, minecraft:bricks: 1, minecraft:white_concrete: 1, minecraft:gray_concrete: 1}
+    window_glass: {minecraft:glass: 1, minecraft:light_gray_stained_glass: 1}
+    window_inner: {minecraft:gray_concrete: 1, minecraft:black_concrete: 1}
+    window_rows: [1, 2]    # 每层 4 格里哪几格是窗
+    light_row: 1
+  low:                     # < 15 m：砖 / 陶瓦配色，每层一条窗带
+    wall: {minecraft:bricks: 2, minecraft:terracotta: 1, minecraft:brown_terracotta: 1, minecraft:light_gray_terracotta: 1, minecraft:white_terracotta: 1}
+    window_glass: {minecraft:glass: 1, minecraft:light_gray_stained_glass: 1}
+    window_inner: {minecraft:gray_concrete: 1, minecraft:black_concrete: 1}
+    window_rows: [1, 2]
+    light_row: 1
+  roof: minecraft:smooth_stone_slab[type=bottom,waterlogged=false]
+
+lights:                    # 夜景灯
+  lit_ratio: [0.30, 0.40]  # 每栋楼在区间内取一个确定的点亮比例
+  sources: {minecraft:sea_lantern: 1, "minecraft:ochre_froglight[axis=y]": 1, minecraft:shroomlight: 1}
+  tinted_ratio: 0.5        # 亮窗中换成暖/冷色玻璃的比例
+  tints: {minecraft:yellow_stained_glass: 1, minecraft:light_blue_stained_glass: 1}
+
+trees:
+  log: minecraft:oak_log[axis=y]
+  leaves: minecraft:oak_leaves[distance=7,persistent=true,waterlogged=false]
+  trunk_height: [4, 6]
+  park_density: 0.01       # leisure=park / natural=wood 内每平方米的树数（0.01 = 每 100 m² 一棵）
+  park_spacing: 6          # 抽样网格间距（米），避免树挤成一团
+
+walls:
+  city_wall: {block: minecraft:stone_bricks, top: "minecraft:stone_brick_slab[type=bottom,waterlogged=false]", height: 10, width: 4}
+  wall: {block: minecraft:stone_bricks, height: 2, width: 1}
+
+osm_style:                 # 斜顶 + 按 OSM 颜色 / 材质上色；只在城市 config 写了 osm_style: true 时用（北京，2026-11-01 用户确认）
+  roof_default_pitch: 0.5  # 有 roof:shape 但没有 roof:height / roof:levels 时：屋顶高 = 半个短边 × 它
+  roof_shapes:             # OSM roof:shape → 几何；没列出的按平顶
+    gabled: gabled
+    hipped: hipped
+    half-hipped: hipped
+    hipped-and-gabled: hipped
+    pyramidal: pyramidal
+    skillion: skillion
+    dome: dome
+  roofs:                   # 坡屋顶材质组：整块 / 楼梯 / 台阶（楼梯朝向、台阶上下由代码补）
+    glazed: {full: minecraft:bamboo_mosaic, stairs: minecraft:bamboo_mosaic_stairs, slab: minecraft:bamboo_mosaic_slab}       # 琉璃瓦（用户确认）
+    marble: {full: minecraft:smooth_quartz, stairs: minecraft:smooth_quartz_stairs, slab: minecraft:smooth_quartz_slab}       # 汉白玉台基的坡道、斜面
+    default: {full: minecraft:deepslate_tiles, stairs: minecraft:deepslate_tile_stairs, slab: minecraft:deepslate_tile_slab}  # 没写颜色的坡顶：青灰瓦
+  roof_colours: {"#fb994d": glazed, orange: glazed, yellow: glazed, gold: glazed}   # roof:colour（小写）→ 材质组
+  roof_materials: {stone: marble}                                                    # 没有 roof:colour 时按 roof:material
+  looks:                   # 整面单色墙，不开窗
+    palace: {wall: minecraft:red_terracotta, eave_lights: true}                                                  # 红墙（用户确认）
+    terrace: {wall: minecraft:smooth_quartz, roof: "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"}  # 汉白玉台基（用户确认）
+  wall_colours: {firebrick: palace, indianred: palace, red: palace, darkred: palace}   # building:colour（小写）→ look
+  wall_materials: {wood: palace, stone: terrace}                                       # building:material → look（颜色优先）
+  eave_lights:             # 宫殿檐下一圈暖光（用户确认）：外层墙最上一层，每 spacing 格一个
+    sources: {"minecraft:ochre_froglight[axis=y]": 1, minecraft:shroomlight: 1}
+    spacing: 2

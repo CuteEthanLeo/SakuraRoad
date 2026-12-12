@@ -1,0 +1,39 @@
+{
+  "_comment": "测试用 festival.json：元素都放在阶段 0 测试场（mapgen/testtrack.py）上。停车坪地面 y=63（站立 y=64），路面条 / 绕圈场路面 y=64（站立 y=65）。",
+  "version": 1,
+  "world": {"spawn": [-30, 64, -5, -90], "border": {"center": [464, 196], "size": 1300}},
+  "hub": {
+    "name": "测试节日中心",
+    "spawn": [-30, 64, -5, -90],
+    "garage": [-40, 64, 5],
+    "car_spawn": [-20, 64, 15, -90],
+    "showroom": [[-50, 64, 30, -90], [-50, 64, 40, -90], [-50, 64, 50, -90]]
+  },
+  "locations": [
+    {"id": "pad_south", "name": "停车坪南", "pos": [-30, 64, 380], "yaw": -90, "radius": 24, "car_spawn": [-20, 64, 380, -90]},
+    {"id": "skidpad", "name": "绕圈场", "pos": [150, 65, 310], "yaw": -90, "radius": 60, "car_spawn": [150, 65, 265, -90]}
+  ],
+  "speed_traps": [
+    {"id": "st01", "name": "柏油直线", "pos": [60, 65, 210], "yaw": -90, "width": 15, "stars_kmh": [60, 100, 140]}
+  ],
+  "speed_zones": [
+    {"id": "sz01", "name": "路面全程", "a": {"pos": [20, 65, 210], "yaw": -90, "width": 15},
+     "b": {"pos": [600, 65, 210], "yaw": -90, "width": 15}, "stars_kmh": [50, 80, 110]}
+  ],
+  "danger_signs": [
+    {"id": "ds01", "name": "沙地飞跃", "pos": [330, 65, 210], "yaw": -90, "width": 15, "stars_m": [10, 30, 60]}
+  ],
+  "daruma": [
+    {"id": "d01", "pos": [-30, 65, 60], "hint": "停车坪"},
+    {"id": "d02", "pos": [150, 66, 330], "hint": "绕圈场里"}
+  ],
+  "races": [
+    {"id": "r01", "name": "路面冲刺", "type": "road", "laps": 1, "reward": 1000, "start": [5, 65, 210, -90],
+     "gates": [{"pos": [200, 65, 210], "yaw": -90, "width": 15}, {"pos": [400, 65, 210], "yaw": -90, "width": 15},
+               {"pos": [620, 65, 210], "yaw": -90, "width": 15}]},
+    {"id": "r02", "name": "绕圈赛", "type": "circuit", "laps": 2, "reward": 2000, "start": [140, 65, 270, -90],
+     "gates": [{"pos": [150, 65, 270], "yaw": -90, "width": 10}, {"pos": [190, 65, 310], "yaw": 0, "width": 10},
+               {"pos": [150, 65, 350], "yaw": 90, "width": 10}, {"pos": [110, 65, 310], "yaw": 180, "width": 10}]}
+  ],
+  "labels": [{"pos": [-30, 68, -8], "text": "樱途节日 · 测试场", "scale": 2.0}]
+}

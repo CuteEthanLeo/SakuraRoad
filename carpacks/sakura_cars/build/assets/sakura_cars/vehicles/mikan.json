@@ -1,0 +1,59 @@
+{
+  "body": {
+    "model": "sakura_cars:models/entity/mikan.obj",
+    "texture": "sakura_cars:textures/entity/mikan_mikan.png"
+  },
+  "_comment": "蜜柑 MIKAN 厢式轻自动车（樱途原创）。网格按实车 ×1.2 建，轴距与诸元一致。",
+  "designRideHeight": 0.446,
+  "seat": [
+    0.4,
+    -0.14,
+    -0.84
+  ],
+  "shadowRadius": 1.3,
+  "sounds": {
+    "engine": {
+      "type": "i4",
+      "pitch": 1.36,
+      "load": 0.95
+    },
+    "turbo": {
+      "pitch": 1.3
+    },
+    "shift": {
+      "pitch": 1.1
+    }
+  },
+  "paints": [
+    {
+      "id": "mikan",
+      "name": "paint.sakura_cars.mikan.mikan",
+      "texture": "sakura_cars:textures/entity/mikan_mikan.png",
+      "swatch": "#EE8A24"
+    },
+    {
+      "id": "hakka",
+      "name": "paint.sakura_cars.mikan.hakka",
+      "texture": "sakura_cars:textures/entity/mikan_hakka.png",
+      "swatch": "#92D2BA"
+    },
+    {
+      "id": "cream",
+      "name": "paint.sakura_cars.mikan.cream",
+      "texture": "sakura_cars:textures/entity/mikan_cream.png",
+      "swatch": "#F4E2A8"
+    },
+    {
+      "id": "express",
+      "name": "paint.sakura_cars.mikan.express",
+      "texture": "sakura_cars:textures/entity/mikan_express.png",
+      "swatch": "#F6F6F4"
+    },
+    {
+      "id": "sora",
+      "name": "paint.sakura_cars.mikan.sora",
+      "texture": "sakura_cars:textures/entity/mikan_sora.png",
+      "swatch": "#76B2E2"
+    }
+  ]
+}

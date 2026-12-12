@@ -1,0 +1,76 @@
+{
+  "_comment": "2.5 直六双涡轮后驱：绞牙短行程硬悬挂、高锁止限滑、45° 大转角、辅助几乎全关。漂移和山路用。",
+  "order": 50,
+  "values": {
+    "wheel_base": 3.03,
+    "track_width": 1.86,
+    "wheel_radius": 0.38,
+    "mass": 1280.0,
+    "weight_distribution": 0.53,
+    "stroke": 0.18,
+    "static_sag": 0.35,
+    "body_clearance": 0.12,
+    "front_anti_roll": 6000.0,
+    "rear_anti_roll": 3800.0,
+    "front_bump_damping": 0.7,
+    "front_rebound_damping": 1.3,
+    "rear_bump_damping": 0.65,
+    "rear_rebound_damping": 1.2,
+    "friction": 1.05,
+    "tire_falloff": 0.05,
+    "peak_torque": 320.0,
+    "peak_torque_rpm": 4400.0,
+    "peak_power_rpm": 6800.0,
+    "idle_rpm": 950.0,
+    "redline_rpm": 7800.0,
+    "engine_inertia": 0.14,
+    "engine_brake": 75.0,
+    "gear_count": 6,
+    "first_gear": 3.3,
+    "top_gear": 0.8,
+    "shift_time": 0.14,
+    "drive_layout": 1,
+    "diff_lock_ratio": 0.6,
+    "diff_preload": 80.0,
+    "abs": 0.15,
+    "traction_control": 0.1,
+    "rolling_resistance": 0.13,
+    "drag_area": 0.68,
+    "front_downforce": 0.06,
+    "rear_downforce": 0.1,
+    "_comment_steer": "最大转角 45° = 0.785 rad（漂移角度套件）",
+    "max_steer": 0.785,
+    "steer_rate": 0.16
+  },
+  "default_parts": {
+    "wheel": "sakura_cars:dish_wheel_bronze",
+    "tire": {
+      "part": "kurumamod:tire_normal",
+      "removable": true
+    },
+    "turbo": {
+      "part": "kurumamod:turbo_stock",
+      "removable": true
+    },
+    "blowoff": {
+      "part": "kurumamod:blowoff_atmospheric",
+      "removable": true
+    },
+    "exhaust": {
+      "part": "kurumamod:sport_muffler",
+      "removable": true
+    },
+    "rear_wing": {
+      "part": "sakura_cars:tsubame_wing",
+      "removable": true
+    },
+    "front_bumper": {
+      "part": "kurumamod:front_lip",
+      "removable": true
+    },
+    "plate": {
+      "part": "kurumamod:plate_jp_private",
+      "removable": true
+    }
+  }
+}

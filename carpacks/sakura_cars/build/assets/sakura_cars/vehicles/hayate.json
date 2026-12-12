@@ -1,0 +1,56 @@
+{
+  "body": {
+    "model": "sakura_cars:models/entity/hayate.obj",
+    "texture": "sakura_cars:textures/entity/hayate_sakura.png"
+  },
+  "_comment": "疾风 HAYATE 拉力掀背（樱途原创）。网格按实车 ×1.2 建，轴距与诸元一致。",
+  "designRideHeight": 0.5628,
+  "seat": [
+    0.42,
+    -0.45,
+    -0.05
+  ],
+  "shadowRadius": 1.5,
+  "sounds": {
+    "engine": {
+      "type": "i4_turbo",
+      "pitch": 1.06,
+      "load": 1.15
+    },
+    "turbo": {
+      "pitch": 1.1
+    }
+  },
+  "paints": [
+    {
+      "id": "sakura",
+      "name": "paint.sakura_cars.hayate.sakura",
+      "texture": "sakura_cars:textures/entity/hayate_sakura.png",
+      "swatch": "#F0F0EC"
+    },
+    {
+      "id": "gunjo",
+      "name": "paint.sakura_cars.hayate.gunjo",
+      "texture": "sakura_cars:textures/entity/hayate_gunjo.png",
+      "swatch": "#1C3C8C"
+    },
+    {
+      "id": "kuro",
+      "name": "paint.sakura_cars.hayate.kuro",
+      "texture": "sakura_cars:textures/entity/hayate_kuro.png",
+      "swatch": "#1A1A1E"
+    },
+    {
+      "id": "lemon",
+      "name": "paint.sakura_cars.hayate.lemon",
+      "texture": "sakura_cars:textures/entity/hayate_lemon.png",
+      "swatch": "#ECCE28"
+    },
+    {
+      "id": "matcha",
+      "name": "paint.sakura_cars.hayate.matcha",
+      "texture": "sakura_cars:textures/entity/hayate_matcha.png",
+      "swatch": "#587C40"
+    }
+  ]
+}

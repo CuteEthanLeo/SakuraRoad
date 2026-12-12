@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "sakura_cars",
+  "version": "1.0.0",
+  "name": "樱途 SAKURA ROAD 车包",
+  "description": "SAKURA ROAD original car pack for KurumaMod: Hayate rally hatch, Inaho kei truck, Miyako taxi, Jinrai tuned coupe, Tabiji touring wagon, Mikan kei van, plus wheels and a swan-neck wing. No code.",
+  "license": "All Rights Reserved",
+  "icon": "sakura_cars.png",
+  "environment": "*",
+  "depends": {
+    "kurumamod": ">=2.2.0",
+    "minecraft": "~26.3"
+  }
+}

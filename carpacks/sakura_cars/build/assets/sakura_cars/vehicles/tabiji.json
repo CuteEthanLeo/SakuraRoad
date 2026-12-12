@@ -1,0 +1,53 @@
+{
+  "body": {
+    "model": "sakura_cars:models/entity/tabiji.obj",
+    "texture": "sakura_cars:textures/entity/tabiji_shirakaba.png"
+  },
+  "_comment": "旅路 TABIJI 旅行车（樱途原创）。网格按实车 ×1.2 建，轴距与诸元一致。",
+  "designRideHeight": 0.5192,
+  "seat": [
+    0.44,
+    -0.3,
+    -0.19
+  ],
+  "shadowRadius": 1.6,
+  "sounds": {
+    "engine": {
+      "type": "flat6",
+      "pitch": 0.96,
+      "load": 1.0
+    }
+  },
+  "paints": [
+    {
+      "id": "shirakaba",
+      "name": "paint.sakura_cars.tabiji.shirakaba",
+      "texture": "sakura_cars:textures/entity/tabiji_shirakaba.png",
+      "swatch": "#EEEEE8"
+    },
+    {
+      "id": "shinrin",
+      "name": "paint.sakura_cars.tabiji.shinrin",
+      "texture": "sakura_cars:textures/entity/tabiji_shinrin.png",
+      "swatch": "#224A36"
+    },
+    {
+      "id": "kon",
+      "name": "paint.sakura_cars.tabiji.kon",
+      "texture": "sakura_cars:textures/entity/tabiji_kon.png",
+      "swatch": "#1C284E"
+    },
+    {
+      "id": "yuugure",
+      "name": "paint.sakura_cars.tabiji.yuugure",
+      "texture": "sakura_cars:textures/entity/tabiji_yuugure.png",
+      "swatch": "#9CA0A6"
+    },
+    {
+      "id": "mokume",
+      "name": "paint.sakura_cars.tabiji.mokume",
+      "texture": "sakura_cars:textures/entity/tabiji_mokume.png",
+      "swatch": "#E8DEC4"
+    }
+  ]
+}

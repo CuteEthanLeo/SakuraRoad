@@ -1,0 +1,10 @@
+execute if score #in sk.tmp matches 1 run return run function sakura:gen/zone/sz01_a
+execute if score #in sk.tmp matches 2 run return run function sakura:gen/zone/sz01_b
+execute if score #in sk.tmp matches 3 run return run function sakura:gen/zone/sz02_a
+execute if score #in sk.tmp matches 4 run return run function sakura:gen/zone/sz02_b
+execute if score #in sk.tmp matches 5 run return run function sakura:gen/zone/sz03_a
+execute if score #in sk.tmp matches 6 run return run function sakura:gen/zone/sz03_b
+execute if score #in sk.tmp matches 7 run return run function sakura:gen/zone/sz04_a
+execute if score #in sk.tmp matches 8 run return run function sakura:gen/zone/sz04_b
+execute if score #in sk.tmp matches 9 run return run function sakura:gen/zone/sz05_a
+execute if score #in sk.tmp matches 10 run return run function sakura:gen/zone/sz05_b

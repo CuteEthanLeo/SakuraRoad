@@ -1,0 +1,15 @@
+{
+  "_comment": "樱途原创「燕」鹅颈尾翼，只装得上迅雷。角度可调 0.5〜1.3 m²",
+  "slot": "rear_wing",
+  "order": 30,
+  "cars": [
+    "sakura_cars:jinrai"
+  ],
+  "aero": {
+    "rear": [
+      0.5,
+      1.3
+    ],
+    "angle": 0.4
+  }
+}

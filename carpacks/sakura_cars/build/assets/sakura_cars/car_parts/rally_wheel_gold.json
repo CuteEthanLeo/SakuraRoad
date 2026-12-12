@@ -1,0 +1,11 @@
+{
+  "wheel": {
+    "model": "sakura_cars:models/entity/rally_wheel.obj",
+    "texture": "sakura_cars:textures/entity/rally_wheel_gold.png",
+    "scale": [
+      0.85,
+      1.0,
+      1.0
+    ]
+  }
+}

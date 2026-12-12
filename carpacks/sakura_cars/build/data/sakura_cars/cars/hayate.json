@@ -1,0 +1,66 @@
+{
+  "_comment": "2.0 涡轮四驱拉力车：长行程软悬挂、前后限滑、近比 6 挡。默认装砂石胎，跑柏油请在改装里换普通胎。",
+  "order": 20,
+  "values": {
+    "wheel_base": 3.06,
+    "track_width": 1.84,
+    "wheel_radius": 0.39,
+    "mass": 1250.0,
+    "weight_distribution": 0.58,
+    "stroke": 0.32,
+    "static_sag": 0.46,
+    "body_clearance": 0.3,
+    "front_anti_roll": 3500.0,
+    "rear_anti_roll": 2500.0,
+    "front_bump_damping": 0.55,
+    "front_rebound_damping": 1.0,
+    "rear_bump_damping": 0.55,
+    "rear_rebound_damping": 1.0,
+    "friction": 1.0,
+    "tire_falloff": 0.05,
+    "peak_torque": 260.0,
+    "peak_torque_rpm": 4000.0,
+    "peak_power_rpm": 6300.0,
+    "idle_rpm": 900.0,
+    "redline_rpm": 7600.0,
+    "engine_inertia": 0.18,
+    "engine_brake": 70.0,
+    "gear_count": 6,
+    "first_gear": 3.4,
+    "top_gear": 0.82,
+    "shift_time": 0.18,
+    "drive_layout": 2,
+    "torque_split": 0.55,
+    "center_diff_lock": 0.35,
+    "diff_lock_ratio": 0.35,
+    "diff_preload": 60.0,
+    "abs": 0.3,
+    "traction_control": 0.5,
+    "rolling_resistance": 0.15,
+    "drag_area": 0.78,
+    "front_downforce": 0.08,
+    "rear_downforce": 0.18,
+    "_comment_steer": "最大转角 38° = 0.663 rad",
+    "max_steer": 0.663,
+    "steer_rate": 0.18
+  },
+  "default_parts": {
+    "wheel": "sakura_cars:rally_wheel_white",
+    "tire": {
+      "part": "kurumamod:tire_dirt",
+      "removable": true
+    },
+    "turbo": {
+      "part": "kurumamod:turbo_stock",
+      "removable": true
+    },
+    "blowoff": {
+      "part": "kurumamod:blowoff_atmospheric",
+      "removable": true
+    },
+    "plate": {
+      "part": "kurumamod:plate_jp_private",
+      "removable": true
+    }
+  }
+}

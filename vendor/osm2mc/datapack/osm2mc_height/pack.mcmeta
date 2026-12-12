@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 81,
+    "description": "osm2mc: overworld min_y -64, height 832, cloud_height 800 (Minecraft 1.21.8)"
+  }
+}

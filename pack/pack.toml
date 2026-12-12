@@ -1,0 +1,148 @@
+# 樱途 SAKURA ROAD 整合包清单。版本由 `python tools/pack.py lock` 解析并写进 pack.lock.json，不手写版本号。
+# side：client = 只装客户端，server = 只装服务端，both = 两边都装；bake = 只在烘焙地图时用，不进任何发布包。
+# pin：锁定 Modrinth version id（不写则取该 MC 版本下最新的 release，没有 release 才取 beta/alpha）。
+
+[pack]
+name = "樱途 SAKURA ROAD"
+id = "sakura-road"
+version = "1.0.0"
+minecraft = "26.3"
+loader = "fabric"
+loader_version = "0.20.1"
+summary = "以真实日本地理为底的原创开放世界赛车整合包：Kuruma 真实物理驾驶、节日赛事、富士山、东京高架、山路与海岸。"
+
+# ---------- 核心 ----------
+[[mod]]
+slug = "fabric-api"
+side = "both"
+
+[[mod]]
+slug = "kuruma"           # 真实物理驾驶、调校、改装、赛事（GPL-3.0）
+side = "both"
+
+# ---------- 性能 ----------
+[[mod]]
+slug = "sodium"
+side = "client"
+
+[[mod]]
+slug = "lithium"
+side = "both"
+
+[[mod]]
+slug = "ferrite-core"
+side = "both"
+
+[[mod]]
+slug = "immediatelyfast"
+side = "client"
+
+[[mod]]
+slug = "entityculling"
+side = "client"
+
+[[mod]]
+slug = "moreculling"
+side = "client"
+
+[[mod]]
+slug = "dynamic-fps"
+side = "client"
+
+[[mod]]
+slug = "krypton"
+side = "both"
+
+# c2me-fabric 已移除（阶段 1）：alpha 版，与 Distant Horizons 同开时 DH 报「Height maps created on non-DH thread，可能卡顿」；
+# 我们的地图全部预生成，c2me 主要的世界生成加速用不上。
+
+# ---------- 画面 ----------
+[[mod]]
+slug = "iris"
+side = "client"
+
+[[mod]]
+slug = "distanthorizons"
+side = "both"
+
+[[mod]]
+slug = "sodium-extra"
+side = "client"
+
+[[mod]]
+slug = "reeses-sodium-options"
+side = "client"
+
+[[mod]]
+slug = "continuity"
+side = "client"
+
+[[mod]]
+slug = "particle-rain"
+side = "client"
+
+# ---------- 界面 / 拍照 / 录像 ----------
+[[mod]]
+slug = "modmenu"
+side = "client"
+
+[[mod]]
+slug = "journeymap"
+side = "both"
+
+[[mod]]
+slug = "controlling"
+side = "client"
+
+[[mod]]
+slug = "zoomify"
+side = "client"
+
+[[mod]]
+slug = "freecam"
+side = "client"
+
+[[mod]]
+slug = "flashback"
+side = "client"
+
+# 标题画面与加载画面不用 FancyMenu / Drippy：改用资源包 sakura_ui 换 Logo、标语和全景图，少 4 个模组更稳。
+
+[[mod]]
+slug = "language-reload"
+side = "client"
+
+[[mod]]
+slug = "i18nupdatemod"
+side = "client"
+
+# ---------- 音效 ----------
+[[mod]]
+slug = "sound-physics-remastered"   # beta：隧道回声；阶段 1 实测不稳就删
+side = "client"
+trial = true
+
+[[mod]]
+slug = "ambientsounds"
+side = "client"
+
+# ---------- 联机 ----------
+[[mod]]
+slug = "chat-heads"
+side = "client"
+
+[[mod]]
+slug = "no-chat-reports"
+side = "both"
+
+# ---------- 只在烘焙地图时用 ----------
+[[mod]]
+slug = "chunky"
+side = "bake"
+
+# ---------- 光影（mrpack 从 Modrinth 引用，不转载） ----------
+[[shader]]
+slug = "complementary-reimagined"
+
+[[shader]]
+slug = "makeup-ultra-fast-shaders"

@@ -1,0 +1,131 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "樱途 SAKURA ROAD",
+    "color": "light_purple",
+    "bold": true
+  },
+  "external_title": {
+    "text": "樱途菜单"
+  },
+  "body": {
+    "type": "minecraft:plain_message",
+    "width": 300,
+    "contents": {
+      "text": "按 Z 键，或在 Esc 暂停菜单里点「樱途菜单」，随时可以打开这里。",
+      "color": "gray"
+    }
+  },
+  "actions": [
+    {
+      "label": {
+        "text": "车库 · 领车",
+        "color": "gold"
+      },
+      "tooltip": {
+        "text": "领已拥有的车，或者用积分解锁新车"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger sk.menu set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "快速旅行",
+        "color": "aqua"
+      },
+      "tooltip": {
+        "text": "传送到节日中心或已发现的地点"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger sk.menu set 3"
+      }
+    },
+    {
+      "label": {
+        "text": "赛事",
+        "color": "yellow"
+      },
+      "tooltip": {
+        "text": "已发现的赛事、个人最佳，传送到起点"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger sk.menu set 4"
+      }
+    },
+    {
+      "label": {
+        "text": "我的进度",
+        "color": "green"
+      },
+      "tooltip": {
+        "text": "积分、达摩、星级、赛事完成情况"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger sk.menu set 5"
+      }
+    },
+    {
+      "label": {
+        "text": "回节日中心",
+        "color": "white"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger sk.go set 1"
+      }
+    },
+    {
+      "label": {
+        "text": "收车（收回我领的车）",
+        "color": "white"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger sk.menu set 9"
+      }
+    },
+    {
+      "label": {
+        "text": "放弃当前赛事",
+        "color": "red"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger sk.menu set 8"
+      }
+    },
+    {
+      "label": {
+        "text": "指南书",
+        "color": "white"
+      },
+      "tooltip": {
+        "text": "再领一本《樱途指南》"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "/trigger sk.menu set 6"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "text": "关闭"
+    },
+    "width": 200
+  }
+}

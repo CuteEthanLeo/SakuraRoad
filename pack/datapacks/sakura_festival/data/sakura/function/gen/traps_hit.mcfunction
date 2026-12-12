@@ -1,0 +1,9 @@
+execute if score #in sk.tmp matches 1 run return run function sakura:gen/trap/st01
+execute if score #in sk.tmp matches 2 run return run function sakura:gen/trap/st02
+execute if score #in sk.tmp matches 3 run return run function sakura:gen/trap/st03
+execute if score #in sk.tmp matches 4 run return run function sakura:gen/trap/st04
+execute if score #in sk.tmp matches 5 run return run function sakura:gen/trap/st05
+execute if score #in sk.tmp matches 6 run return run function sakura:gen/trap/st06
+execute if score #in sk.tmp matches 7 run return run function sakura:gen/trap/st07
+execute if score #in sk.tmp matches 8 run return run function sakura:gen/trap/st08
+execute if score #in sk.tmp matches 9 run return run function sakura:gen/trap/st09

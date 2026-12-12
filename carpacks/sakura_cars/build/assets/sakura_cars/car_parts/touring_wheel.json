@@ -1,0 +1,11 @@
+{
+  "wheel": {
+    "model": "sakura_cars:models/entity/touring_wheel.obj",
+    "texture": "sakura_cars:textures/entity/touring_wheel.png",
+    "scale": [
+      0.85,
+      1.0,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+$dialog show @s {type:"minecraft:multi_action",title:{text:"快速旅行",color:"aqua",bold:true},body:{type:"minecraft:plain_message",width:400,contents:{text:"已发现 $(n) / 15 个地点。开车经过地图上的地名就会发现它。坐在车里传送时，车会一起带过去。",color:"gray"}},actions:$(actions),columns:2,exit_action:{label:{text:"返回菜单"},width:200,action:{type:"minecraft:show_dialog",dialog:"sakura:menu"}}}

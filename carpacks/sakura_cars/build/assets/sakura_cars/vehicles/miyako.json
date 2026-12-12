@@ -1,0 +1,53 @@
+{
+  "body": {
+    "model": "sakura_cars:models/entity/miyako.obj",
+    "texture": "sakura_cars:textures/entity/miyako_sakura_kotsu.png"
+  },
+  "_comment": "都 MIYAKO 出租车（樱途原创）。网格按实车 ×1.2 建，轴距与诸元一致。车顶行灯的灯面用 light_tail 材质并展开 UV，颜色取贴图，常亮微光。",
+  "designRideHeight": 0.5308,
+  "seat": [
+    0.44,
+    -0.36,
+    -0.23
+  ],
+  "shadowRadius": 1.6,
+  "sounds": {
+    "engine": {
+      "type": "i4",
+      "pitch": 0.92,
+      "load": 0.8
+    }
+  },
+  "paints": [
+    {
+      "id": "sakura_kotsu",
+      "name": "paint.sakura_cars.miyako.sakura_kotsu",
+      "texture": "sakura_cars:textures/entity/miyako_sakura_kotsu.png",
+      "swatch": "#EEC22A"
+    },
+    {
+      "id": "miyako_green",
+      "name": "paint.sakura_cars.miyako.miyako_green",
+      "texture": "sakura_cars:textures/entity/miyako_miyako_green.png",
+      "swatch": "#226848"
+    },
+    {
+      "id": "hire_black",
+      "name": "paint.sakura_cars.miyako.hire_black",
+      "texture": "sakura_cars:textures/entity/miyako_hire_black.png",
+      "swatch": "#141418"
+    },
+    {
+      "id": "sora_blue",
+      "name": "paint.sakura_cars.miyako.sora_blue",
+      "texture": "sakura_cars:textures/entity/miyako_sora_blue.png",
+      "swatch": "#2658A8"
+    },
+    {
+      "id": "sakura_pink",
+      "name": "paint.sakura_cars.miyako.sakura_pink",
+      "texture": "sakura_cars:textures/entity/miyako_sakura_pink.png",
+      "swatch": "#EC96B0"
+    }
+  ]
+}

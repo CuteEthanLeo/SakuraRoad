@@ -1,0 +1,35 @@
+execute if score @s sk.go matches 1 run return run function sakura:travel/to {x:540.5,y:66.0,z:765.5,yaw:180,name:"樱途节日中心"}
+execute if score @s sk.go matches 101 if entity @s[tag=sk.l.hub] run return run function sakura:travel/to {x:655.5,y:66.0,z:700.5,yaw:-90,name:"樱途节日中心"}
+execute if score @s sk.go matches 102 if entity @s[tag=sk.l.inaho_mura] run return run function sakura:travel/to {x:268.5,y:66.0,z:-2855.5,yaw:135,name:"稻穗村"}
+execute if score @s sk.go matches 103 if entity @s[tag=sk.l.sakuragawa] run return run function sakura:travel/to {x:-398.5,y:65.0,z:-2343.5,yaw:-38,name:"樱川町"}
+execute if score @s sk.go matches 104 if entity @s[tag=sk.l.togo] run return run function sakura:travel/to {x:1081.5,y:66.0,z:-1564.5,yaw:125,name:"东乡"}
+execute if score @s sk.go matches 105 if entity @s[tag=sk.l.ashinoko] run return run function sakura:travel/to {x:-1207.5,y:145.0,z:2135.5,yaw:-54,name:"芦之湖町"}
+execute if score @s sk.go matches 106 if entity @s[tag=sk.l.goko] run return run function sakura:travel/to {x:-2197.5,y:101.0,z:-1593.5,yaw:-39,name:"富士五湖"}
+execute if score @s sk.go matches 107 if entity @s[tag=sk.l.shonan] run return run function sakura:travel/to {x:240.5,y:69.0,z:2687.5,yaw:90,name:"湘南町"}
+execute if score @s sk.go matches 108 if entity @s[tag=sk.l.fuji5n] run return run function sakura:travel/to {x:-2442.5,y:137.0,z:-742.5,yaw:-73,name:"富士山五合目（北）"}
+execute if score @s sk.go matches 109 if entity @s[tag=sk.l.fuji5s] run return run function sakura:travel/to {x:-2478.5,y:133.0,z:-111.5,yaw:-54,name:"富士山五合目（南）"}
+execute if score @s sk.go matches 110 if entity @s[tag=sk.l.miura] run return run function sakura:travel/to {x:3629.5,y:72.0,z:3312.5,yaw:-31,name:"三浦岬灯塔"}
+execute if score @s sk.go matches 111 if entity @s[tag=sk.l.enoshima] run return run function sakura:travel/to {x:1360.5,y:63.0,z:3000.5,yaw:-3,name:"江之岛"}
+execute if score @s sk.go matches 112 if entity @s[tag=sk.l.fuji_pa] run return run function sakura:travel/to {x:-2694.5,y:69.0,z:-2466.5,yaw:-107,name:"富士北麓 PA"}
+execute if score @s sk.go matches 113 if entity @s[tag=sk.l.shinjuku] run return run function sakura:travel/to {x:1788.5,y:65.0,z:-1024.5,yaw:-180,name:"新宿"}
+execute if score @s sk.go matches 114 if entity @s[tag=sk.l.hakone_pass] run return run function sakura:travel/to {x:-1272.5,y:180.0,z:1186.5,yaw:102,name:"箱根山顶"}
+execute if score @s sk.go matches 115 if entity @s[tag=sk.l.shonan_beach] run return run function sakura:travel/to {x:1599.5,y:65.0,z:2641.5,yaw:82,name:"湘南海滩"}
+execute if score @s sk.go matches 201 if entity @s[tag=sk.rd.r_grand_loop] run return run function sakura:travel/to {x:1779.5,y:73.0,z:-365.5,yaw:-91,name:"赛事「樱途大环线」起点"}
+execute if score @s sk.go matches 202 if entity @s[tag=sk.rd.r_circuit_gp] run return run function sakura:travel/to {x:1299.5,y:66.0,z:215.5,yaw:-89,name:"赛事「樱途赛道 GP」起点"}
+execute if score @s sk.go matches 203 if entity @s[tag=sk.rd.r_drag] run return run function sakura:travel/to {x:1000.5,y:66.0,z:260.5,yaw:-120,name:"赛事「樱途直线加速」起点"}
+execute if score @s sk.go matches 204 if entity @s[tag=sk.rd.r_shinjuku_ring] run return run function sakura:travel/to {x:1895.5,y:64.0,z:-2108.5,yaw:-112,name:"赛事「新宿环状」起点"}
+execute if score @s sk.go matches 205 if entity @s[tag=sk.rd.r_shuto] run return run function sakura:travel/to {x:1510.5,y:68.0,z:-541.5,yaw:-63,name:"赛事「首都高夜行」起点"}
+execute if score @s sk.go matches 206 if entity @s[tag=sk.rd.r_hakone_up] run return run function sakura:travel/to {x:-425.5,y:118.0,z:2494.5,yaw:136,name:"赛事「箱根收费道爬坡」起点"}
+execute if score @s sk.go matches 207 if entity @s[tag=sk.rd.r_skyline] run return run function sakura:travel/to {x:-419.5,y:180.0,z:1290.5,yaw:85,name:"赛事「芦之湖山脊线」起点"}
+execute if score @s sk.go matches 208 if entity @s[tag=sk.rd.r_subaru] run return run function sakura:travel/to {x:-2201.5,y:101.0,z:-1597.5,yaw:-8,name:"赛事「富士斯巴鲁登山赛」起点"}
+execute if score @s sk.go matches 209 if entity @s[tag=sk.rd.r_ochudo] run return run function sakura:travel/to {x:-2099.5,y:130.0,z:-399.5,yaw:10,name:"赛事「富士御中道拉力」起点"}
+execute if score @s sk.go matches 210 if entity @s[tag=sk.rd.r_rice] run return run function sakura:travel/to {x:-249.5,y:66.0,z:-3149.5,yaw:22,name:"赛事「稻田拉力」起点"}
+execute if score @s sk.go matches 211 if entity @s[tag=sk.rd.r_forest] run return run function sakura:travel/to {x:2300.5,y:89.0,z:-2849.5,yaw:-58,name:"赛事「东北林道越野」起点"}
+execute if score @s sk.go matches 212 if entity @s[tag=sk.rd.r_lakes] run return run function sakura:travel/to {x:-3349.5,y:91.0,z:-1299.5,yaw:-47,name:"赛事「富士五湖巡游」起点"}
+execute if score @s sk.go matches 213 if entity @s[tag=sk.rd.r_plains] run return run function sakura:travel/to {x:-1386.5,y:68.0,z:-2594.5,yaw:41,name:"赛事「关东平原大道」起点"}
+execute if score @s sk.go matches 214 if entity @s[tag=sk.rd.r_country_n] run return run function sakura:travel/to {x:319.5,y:65.0,z:-2800.5,yaw:-124,name:"赛事「北部乡道」起点"}
+execute if score @s sk.go matches 215 if entity @s[tag=sk.rd.r_shonan] run return run function sakura:travel/to {x:2574.5,y:72.0,z:2454.5,yaw:68,name:"赛事「湘南海岸冲刺」起点"}
+execute if score @s sk.go matches 216 if entity @s[tag=sk.rd.r_miura] run return run function sakura:travel/to {x:3237.5,y:70.0,z:2302.5,yaw:-46,name:"赛事「三浦岬山路」起点"}
+execute if score @s sk.go matches 217 if entity @s[tag=sk.rd.r_hub_coast] run return run function sakura:travel/to {x:520.5,y:66.0,z:885.5,yaw:0,name:"赛事「中心—海岸冲刺」起点"}
+execute if score @s sk.go matches 218 if entity @s[tag=sk.rd.r_fuji_hakone] run return run function sakura:travel/to {x:-2439.5,y:133.0,z:-79.5,yaw:125,name:"赛事「富士箱根峠」起点"}
+tellraw @s {text:"这个地方还没发现：先开车去一次。",color:"red"}

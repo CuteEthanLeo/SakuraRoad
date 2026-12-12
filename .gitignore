@@ -1,0 +1,12 @@
+.venv/
+.cache/
+out/
+dist/
+tools/server/run/
+tools/server/datagen/
+tools/server/jars/
+__pycache__/
+.pytest_cache/
+tools/server/run-*/
+tools/server/test-mods/
+*.log

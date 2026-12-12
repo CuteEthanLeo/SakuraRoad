@@ -1,0 +1,11 @@
+{
+  "wheel": {
+    "model": "sakura_cars:models/entity/hubcap.obj",
+    "texture": "sakura_cars:textures/entity/hubcap.png",
+    "scale": [
+      0.8,
+      1.0,
+      1.0
+    ]
+  }
+}

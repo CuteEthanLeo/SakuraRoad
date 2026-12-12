@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:mul",
+  "inputs": [
+    {
+      "type": "minecraft:length",
+      "inputs": [
+        {
+          "type": "minecraft:from_int",
+          "input": {
+            "type": "minecraft:score",
+            "target": "target_entity",
+            "score": "sk.dx"
+          }
+        },
+        {
+          "type": "minecraft:from_int",
+          "input": {
+            "type": "minecraft:score",
+            "target": "target_entity",
+            "score": "sk.dz"
+          }
+        }
+      ]
+    },
+    0.72
+  ]
+}

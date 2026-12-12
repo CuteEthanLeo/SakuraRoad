@@ -1,0 +1,14 @@
+execute if score @s sk.buyok matches 1 unless entity @s[tag=sk.c.sakura_cars.inaho] if score @s sk.cr matches 0.. run function sakura:garage/bought {i:1,id:"sakura_cars:inaho",tag:"sk.c.sakura_cars.inaho",name:"稻穗 轻卡",price:0}
+execute if score @s sk.buyok matches 1 unless entity @s[tag=sk.c.sakura_cars.inaho] unless score @s sk.cr matches 0.. run tellraw @s {text:"积分不够：解锁 稻穗 轻卡 需要 0 积分。",color:"red"}
+execute if score @s sk.buyok matches 2 unless entity @s[tag=sk.c.sakura_cars.miyako] if score @s sk.cr matches 0.. run function sakura:garage/bought {i:2,id:"sakura_cars:miyako",tag:"sk.c.sakura_cars.miyako",name:"都 出租车",price:0}
+execute if score @s sk.buyok matches 2 unless entity @s[tag=sk.c.sakura_cars.miyako] unless score @s sk.cr matches 0.. run tellraw @s {text:"积分不够：解锁 都 出租车 需要 0 积分。",color:"red"}
+execute if score @s sk.buyok matches 3 unless entity @s[tag=sk.c.sakura_cars.mikan] if score @s sk.cr matches 6000.. run function sakura:garage/bought {i:3,id:"sakura_cars:mikan",tag:"sk.c.sakura_cars.mikan",name:"蜜柑 厢式轻自动车",price:6000}
+execute if score @s sk.buyok matches 3 unless entity @s[tag=sk.c.sakura_cars.mikan] unless score @s sk.cr matches 6000.. run tellraw @s {text:"积分不够：解锁 蜜柑 厢式轻自动车 需要 6,000 积分。",color:"red"}
+execute if score @s sk.buyok matches 4 unless entity @s[tag=sk.c.sakura_cars.tabiji] if score @s sk.cr matches 26000.. run function sakura:garage/bought {i:4,id:"sakura_cars:tabiji",tag:"sk.c.sakura_cars.tabiji",name:"旅路 旅行车",price:26000}
+execute if score @s sk.buyok matches 4 unless entity @s[tag=sk.c.sakura_cars.tabiji] unless score @s sk.cr matches 26000.. run tellraw @s {text:"积分不够：解锁 旅路 旅行车 需要 26,000 积分。",color:"red"}
+execute if score @s sk.buyok matches 5 unless entity @s[tag=sk.c.kurumamod.car] if score @s sk.cr matches 30000.. run function sakura:garage/bought {i:5,id:"kurumamod:car",tag:"sk.c.kurumamod.car",name:"Kuruma 原厂跑车",price:30000}
+execute if score @s sk.buyok matches 5 unless entity @s[tag=sk.c.kurumamod.car] unless score @s sk.cr matches 30000.. run tellraw @s {text:"积分不够：解锁 Kuruma 原厂跑车 需要 30,000 积分。",color:"red"}
+execute if score @s sk.buyok matches 6 unless entity @s[tag=sk.c.sakura_cars.hayate] if score @s sk.cr matches 38000.. run function sakura:garage/bought {i:6,id:"sakura_cars:hayate",tag:"sk.c.sakura_cars.hayate",name:"疾风 拉力掀背",price:38000}
+execute if score @s sk.buyok matches 6 unless entity @s[tag=sk.c.sakura_cars.hayate] unless score @s sk.cr matches 38000.. run tellraw @s {text:"积分不够：解锁 疾风 拉力掀背 需要 38,000 积分。",color:"red"}
+execute if score @s sk.buyok matches 7 unless entity @s[tag=sk.c.sakura_cars.jinrai] if score @s sk.cr matches 45000.. run function sakura:garage/bought {i:7,id:"sakura_cars:jinrai",tag:"sk.c.sakura_cars.jinrai",name:"迅雷 改装跑车",price:45000}
+execute if score @s sk.buyok matches 7 unless entity @s[tag=sk.c.sakura_cars.jinrai] unless score @s sk.cr matches 45000.. run tellraw @s {text:"积分不够：解锁 迅雷 改装跑车 需要 45,000 积分。",color:"red"}

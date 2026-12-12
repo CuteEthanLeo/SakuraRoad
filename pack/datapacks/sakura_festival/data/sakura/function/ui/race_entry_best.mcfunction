@@ -1,0 +1,1 @@
+$data modify storage sakura:ui actions append value {label:{text:"",extra:[{text:"▶ ",color:"yellow"},{text:"$(name)",color:"white"},{text:"   $(m):$(s10)$(s1).$(c10)$(c1)",color:"aqua"}]},tooltip:{text:"$(info) · 个人最佳 $(m):$(s10)$(s1).$(c10)$(c1) · 点击传送到起点"},width:300,action:{type:"minecraft:run_command",command:"/trigger sk.go set $(go)"}}

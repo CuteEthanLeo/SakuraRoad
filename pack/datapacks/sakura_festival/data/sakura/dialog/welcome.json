@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "欢迎来到樱途岛",
+    "color": "light_purple",
+    "bold": true
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "width": 420,
+      "contents": {
+        "text": "一座浓缩了日本风景的赛车岛：都市高架、富士山、山道、海岸线和田园。",
+        "color": "white"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 420,
+      "contents": {
+        "text": "按 Z 打开樱途菜单（也可以 Esc →「樱途菜单」）\n菜单里「车库 · 领车」，稻穗轻卡和都出租车一开始就有",
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 420,
+      "contents": {
+        "text": "W/S 油门刹车　A/D 转向　F/R 降挡升挡　空格 手刹\nL 车灯　V 视角　G 调校　K 计时赛/联机　M 地图",
+        "color": "aqua"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "width": 420,
+      "contents": {
+        "text": "发现地点、过测速点、飞跃、收集达摩、完成赛事都能赚积分，用来解锁新车。\n背包里有一本《樱途指南》。",
+        "color": "gray"
+      }
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "去车库领车",
+      "color": "gold"
+    },
+    "width": 200,
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "/trigger sk.menu set 2"
+    }
+  }
+}

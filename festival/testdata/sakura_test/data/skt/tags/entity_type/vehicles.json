@@ -1,0 +1,1 @@
+{"_comment": "测试用：覆盖 sakura:in_car，让矿车也算「在车里」。Kuruma 会把被 /tp 抬高的车立刻按回地面，飞跃只能用矿车（原版重力）模拟。", "values": ["kurumamod:car", "minecraft:minecart"]}

@@ -1,0 +1,108 @@
+{
+  "body": {
+    "model": "sakura_cars:models/entity/jinrai.obj",
+    "texture": "sakura_cars:textures/entity/jinrai_yozakura.png"
+  },
+  "_comment": "迅雷 JINRAI 改装跑车（樱途原创）。网格按实车 ×1.2 建，轴距与诸元一致。尾翼、前唇、排气的外观都在车身 OBJ 的 part_* 对象里。",
+  "designRideHeight": 0.497,
+  "seat": [
+    0.4,
+    -0.54,
+    0.25
+  ],
+  "shadowRadius": 1.5,
+  "sounds": {
+    "engine": {
+      "type": "i6",
+      "pitch": 1.04,
+      "load": 1.2
+    },
+    "turbo": {
+      "pitch": 0.95
+    }
+  },
+  "parts": {
+    "sakura_cars:tsubame_wing": {
+      "show": [
+        "part_tsubame_wing"
+      ]
+    },
+    "kurumamod:gt_wing": {
+      "show": [
+        "part_gt_wing"
+      ]
+    },
+    "kurumamod:gt_wing_low": {
+      "show": [
+        "part_gt_wing_low"
+      ]
+    },
+    "kurumamod:ducktail": {
+      "show": [
+        "part_ducktail"
+      ]
+    },
+    "kurumamod:front_lip": {
+      "show": [
+        "part_front_lip"
+      ]
+    },
+    "kurumamod:front_splitter": {
+      "show": [
+        "part_front_splitter"
+      ]
+    },
+    "kurumamod:stock_muffler": {
+      "show": [
+        "part_exhaust-stock"
+      ]
+    },
+    "kurumamod:sport_muffler": {
+      "show": [
+        "part_exhaust-sport"
+      ]
+    },
+    "kurumamod:twin_muffler": {
+      "show": [
+        "part_exhaust-twin"
+      ]
+    },
+    "kurumamod:straight_pipe": {
+      "show": [
+        "part_exhaust-straight"
+      ]
+    }
+  },
+  "paints": [
+    {
+      "id": "yozakura",
+      "name": "paint.sakura_cars.jinrai.yozakura",
+      "texture": "sakura_cars:textures/entity/jinrai_yozakura.png",
+      "swatch": "#141418"
+    },
+    {
+      "id": "shiden",
+      "name": "paint.sakura_cars.jinrai.shiden",
+      "texture": "sakura_cars:textures/entity/jinrai_shiden.png",
+      "swatch": "#3A1E5C"
+    },
+    {
+      "id": "akane",
+      "name": "paint.sakura_cars.jinrai.akane",
+      "texture": "sakura_cars:textures/entity/jinrai_akane.png",
+      "swatch": "#C01822"
+    },
+    {
+      "id": "shinju",
+      "name": "paint.sakura_cars.jinrai.shinju",
+      "texture": "sakura_cars:textures/entity/jinrai_shinju.png",
+      "swatch": "#EEEEE8"
+    },
+    {
+      "id": "ruri",
+      "name": "paint.sakura_cars.jinrai.ruri",
+      "texture": "sakura_cars:textures/entity/jinrai_ruri.png",
+      "swatch": "#1A5CB2"
+    }
+  ]
+}

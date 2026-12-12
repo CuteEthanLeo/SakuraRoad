@@ -1,0 +1,415 @@
+{
+  "_comment": "由 carpacks/sakura_cars/build.py 生成，别手改。price 是建议解锁积分，0 = 起步车。",
+  "pack": "sakura_cars",
+  "version": "1.0.0",
+  "cars": [
+    {
+      "id": "sakura_cars:hayate",
+      "names": {
+        "zh_cn": "疾风 拉力掀背",
+        "en_us": "Hayate Rally Hatch",
+        "ja_jp": "疾風 ラリーハッチ"
+      },
+      "type": {
+        "zh_cn": "拉力掀背",
+        "en_us": "Rally hatchback",
+        "ja_jp": "ラリーハッチバック"
+      },
+      "drive": "AWD",
+      "engine": {
+        "zh_cn": "2.0 四缸涡轮",
+        "en_us": "2.0 L I4 turbo",
+        "ja_jp": "2.0L 直4ターボ"
+      },
+      "power_ps": 260,
+      "torque_nm": 260.0,
+      "turbo": true,
+      "mass_kg": 1250.0,
+      "class": "A",
+      "price": 38000,
+      "starter": false,
+      "paints": [
+        {
+          "id": "sakura",
+          "names": {
+            "zh_cn": "樱白",
+            "en_us": "Sakura White",
+            "ja_jp": "さくらホワイト"
+          }
+        },
+        {
+          "id": "gunjo",
+          "names": {
+            "zh_cn": "群青金",
+            "en_us": "Ultramarine & Gold",
+            "ja_jp": "群青ゴールド"
+          }
+        },
+        {
+          "id": "kuro",
+          "names": {
+            "zh_cn": "黑橙",
+            "en_us": "Black & Orange",
+            "ja_jp": "ブラックオレンジ"
+          }
+        },
+        {
+          "id": "lemon",
+          "names": {
+            "zh_cn": "柠檬黄",
+            "en_us": "Lemon Yellow",
+            "ja_jp": "レモンイエロー"
+          }
+        },
+        {
+          "id": "matcha",
+          "names": {
+            "zh_cn": "抹茶",
+            "en_us": "Matcha",
+            "ja_jp": "抹茶"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sakura_cars:inaho",
+      "names": {
+        "zh_cn": "稻穗 轻卡",
+        "en_us": "Inaho Kei Truck",
+        "ja_jp": "稲穂 軽トラ"
+      },
+      "type": {
+        "zh_cn": "轻卡",
+        "en_us": "Kei truck",
+        "ja_jp": "軽トラ"
+      },
+      "drive": "4WD",
+      "engine": {
+        "zh_cn": "660cc 三缸自然吸气",
+        "en_us": "660 cc I3",
+        "ja_jp": "660cc 3気筒"
+      },
+      "power_ps": 46,
+      "torque_nm": 64.0,
+      "turbo": false,
+      "mass_kg": 780.0,
+      "class": "D",
+      "price": 0,
+      "starter": true,
+      "paints": [
+        {
+          "id": "white",
+          "names": {
+            "zh_cn": "雪白",
+            "en_us": "Snow White",
+            "ja_jp": "スノーホワイト"
+          }
+        },
+        {
+          "id": "silver",
+          "names": {
+            "zh_cn": "银灰",
+            "en_us": "Silver",
+            "ja_jp": "シルバー"
+          }
+        },
+        {
+          "id": "sky",
+          "names": {
+            "zh_cn": "天空蓝",
+            "en_us": "Sky Blue",
+            "ja_jp": "スカイブルー"
+          }
+        },
+        {
+          "id": "sakura",
+          "names": {
+            "zh_cn": "樱花粉",
+            "en_us": "Sakura Pink",
+            "ja_jp": "さくらピンク"
+          }
+        },
+        {
+          "id": "matcha",
+          "names": {
+            "zh_cn": "抹茶绿",
+            "en_us": "Matcha Green",
+            "ja_jp": "抹茶グリーン"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sakura_cars:miyako",
+      "names": {
+        "zh_cn": "都 出租车",
+        "en_us": "Miyako Taxi",
+        "ja_jp": "都 タクシー"
+      },
+      "type": {
+        "zh_cn": "出租车",
+        "en_us": "Taxi",
+        "ja_jp": "タクシー"
+      },
+      "drive": "FR",
+      "engine": {
+        "zh_cn": "1.8 LPG 四缸",
+        "en_us": "1.8 L I4 LPG",
+        "ja_jp": "1.8L 直4 LPG"
+      },
+      "power_ps": 100,
+      "torque_nm": 160.0,
+      "turbo": false,
+      "mass_kg": 1300.0,
+      "class": "D",
+      "price": 0,
+      "starter": true,
+      "paints": [
+        {
+          "id": "sakura_kotsu",
+          "names": {
+            "zh_cn": "樱途交通·黄",
+            "en_us": "Sakura Kotsu (Yellow)",
+            "ja_jp": "さくら交通・黄"
+          }
+        },
+        {
+          "id": "miyako_green",
+          "names": {
+            "zh_cn": "都交通·绿白",
+            "en_us": "Miyako Kotsu (Green/White)",
+            "ja_jp": "都交通・緑白"
+          }
+        },
+        {
+          "id": "hire_black",
+          "names": {
+            "zh_cn": "黑色包车",
+            "en_us": "Black Hire",
+            "ja_jp": "黒塗りハイヤー"
+          }
+        },
+        {
+          "id": "sora_blue",
+          "names": {
+            "zh_cn": "天空出租·蓝白",
+            "en_us": "Sora Taxi (Blue/White)",
+            "ja_jp": "そらタクシー・青白"
+          }
+        },
+        {
+          "id": "sakura_pink",
+          "names": {
+            "zh_cn": "樱花出租·粉白",
+            "en_us": "Sakura Taxi (Pink/White)",
+            "ja_jp": "さくらタクシー・桃白"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sakura_cars:jinrai",
+      "names": {
+        "zh_cn": "迅雷 改装跑车",
+        "en_us": "Jinrai Tuned Coupe",
+        "ja_jp": "迅雷 チューンドクーペ"
+      },
+      "type": {
+        "zh_cn": "改装跑车",
+        "en_us": "Tuned coupe",
+        "ja_jp": "チューンドクーペ"
+      },
+      "drive": "FR",
+      "engine": {
+        "zh_cn": "2.5 直六双涡轮",
+        "en_us": "2.5 L I6 twin-turbo",
+        "ja_jp": "2.5L 直6ツインターボ"
+      },
+      "power_ps": 280,
+      "torque_nm": 320.0,
+      "turbo": true,
+      "mass_kg": 1280.0,
+      "class": "S",
+      "price": 45000,
+      "starter": false,
+      "paints": [
+        {
+          "id": "yozakura",
+          "names": {
+            "zh_cn": "夜樱黑",
+            "en_us": "Yozakura Black",
+            "ja_jp": "夜桜ブラック"
+          }
+        },
+        {
+          "id": "shiden",
+          "names": {
+            "zh_cn": "紫电",
+            "en_us": "Shiden Purple",
+            "ja_jp": "紫電パープル"
+          }
+        },
+        {
+          "id": "akane",
+          "names": {
+            "zh_cn": "茜红",
+            "en_us": "Akane Red",
+            "ja_jp": "茜レッド"
+          }
+        },
+        {
+          "id": "shinju",
+          "names": {
+            "zh_cn": "珍珠白",
+            "en_us": "Pearl White",
+            "ja_jp": "パールホワイト"
+          }
+        },
+        {
+          "id": "ruri",
+          "names": {
+            "zh_cn": "瑠璃蓝",
+            "en_us": "Ruri Blue",
+            "ja_jp": "瑠璃ブルー"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sakura_cars:tabiji",
+      "names": {
+        "zh_cn": "旅路 旅行车",
+        "en_us": "Tabiji Touring Wagon",
+        "ja_jp": "旅路 ツーリングワゴン"
+      },
+      "type": {
+        "zh_cn": "旅行车",
+        "en_us": "Touring wagon",
+        "ja_jp": "ステーションワゴン"
+      },
+      "drive": "AWD",
+      "engine": {
+        "zh_cn": "3.0 水平对置六缸",
+        "en_us": "3.0 L flat-six",
+        "ja_jp": "3.0L 水平対向6気筒"
+      },
+      "power_ps": 245,
+      "torque_nm": 300.0,
+      "turbo": false,
+      "mass_kg": 1500.0,
+      "class": "B",
+      "price": 26000,
+      "starter": false,
+      "paints": [
+        {
+          "id": "shirakaba",
+          "names": {
+            "zh_cn": "白桦白",
+            "en_us": "Birch White",
+            "ja_jp": "白樺ホワイト"
+          }
+        },
+        {
+          "id": "shinrin",
+          "names": {
+            "zh_cn": "深林绿",
+            "en_us": "Forest Green",
+            "ja_jp": "深緑"
+          }
+        },
+        {
+          "id": "kon",
+          "names": {
+            "zh_cn": "藏青",
+            "en_us": "Deep Navy",
+            "ja_jp": "紺"
+          }
+        },
+        {
+          "id": "yuugure",
+          "names": {
+            "zh_cn": "暮色银",
+            "en_us": "Dusk Silver",
+            "ja_jp": "夕暮れシルバー"
+          }
+        },
+        {
+          "id": "mokume",
+          "names": {
+            "zh_cn": "复古木纹",
+            "en_us": "Retro Woodgrain",
+            "ja_jp": "木目レトロ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sakura_cars:mikan",
+      "names": {
+        "zh_cn": "蜜柑 厢式轻自动车",
+        "en_us": "Mikan Kei Van",
+        "ja_jp": "蜜柑 軽バン"
+      },
+      "type": {
+        "zh_cn": "厢式轻自动车",
+        "en_us": "Kei van",
+        "ja_jp": "軽バン"
+      },
+      "drive": "FF",
+      "engine": {
+        "zh_cn": "660cc 三缸涡轮",
+        "en_us": "660 cc I3 turbo",
+        "ja_jp": "660cc 3気筒ターボ"
+      },
+      "power_ps": 64,
+      "torque_nm": 70.0,
+      "turbo": true,
+      "mass_kg": 920.0,
+      "class": "D",
+      "price": 6000,
+      "starter": false,
+      "paints": [
+        {
+          "id": "mikan",
+          "names": {
+            "zh_cn": "蜜柑橙",
+            "en_us": "Mikan Orange",
+            "ja_jp": "みかんオレンジ"
+          }
+        },
+        {
+          "id": "hakka",
+          "names": {
+            "zh_cn": "薄荷绿",
+            "en_us": "Mint Green",
+            "ja_jp": "ミントグリーン"
+          }
+        },
+        {
+          "id": "cream",
+          "names": {
+            "zh_cn": "奶油黄",
+            "en_us": "Cream Yellow",
+            "ja_jp": "クリームイエロー"
+          }
+        },
+        {
+          "id": "express",
+          "names": {
+            "zh_cn": "樱途快递",
+            "en_us": "Sakura Express",
+            "ja_jp": "さくら急便"
+          }
+        },
+        {
+          "id": "sora",
+          "names": {
+            "zh_cn": "天空蓝",
+            "en_us": "Sky Blue",
+            "ja_jp": "スカイブルー"
+          }
+        }
+      ]
+    }
+  ]
+}

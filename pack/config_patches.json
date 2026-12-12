@@ -1,0 +1,11 @@
+{
+  "_说明": "tools/config_baseline.py 用：从一次干净启动生成的默认配置出发，只改这里列出的键，结果写进 pack/config/。改模组版本后重跑即可。",
+  "iris.properties": {"type": "properties", "set": {
+    "enableShaders": "true", "shaderPack": "ComplementaryReimagined_r5.10.1.zip", "disableUpdateMessage": "true"}},
+  "modmenu.json": {"type": "json", "set": {"update_checker": false, "button_update_badge": false}},
+  "DistantHorizons.toml": {"type": "toml", "set": {
+    "enableAutoUpdater": "false", "showHighVanillaRenderDistanceWarning": "false", "showReplayWarningOnStartup": "false"}},
+  "kurumamod-client.toml": {"type": "toml", "set": {"showTelemetry": "false", "speedUnit": "\"KMH\"", "gaugeTheme": "\"CLASSIC\""}},
+  "zoomify.json": {"type": "json", "set": {}},
+  "dynamic_fps.json": {"type": "json", "set": {}}
+}

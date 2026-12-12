@@ -1,0 +1,17 @@
+# 樱途：新宿城区（1:1）。比 osm2mc 的东京 bbox 往南移 0.005°，把首都高 4 号新宿线（甲州街道上方的高架）整段纳入。
+name: sakura_shinjuku
+level_name: Sakura-Shinjuku
+bbox: [35.6765, 139.685, 35.6955, 139.710]   # 南, 西, 北, 东
+epsg: 32654
+seed: 20261211
+snapshot:
+  file: E:/Projects/osm2mc/data/snapshots/kanto-261001.osm.pbf
+  date: "2026-10-01"
+  sha256: 5e0b1bec8d8754a18db3950c6a39e4921e8c19069106a1ac038731f3d250ca83
+water_polygons: null
+road_material: black
+water_depth: 5
+spawn:
+  name: Tokyo Metropolitan Government Building
+  osm: way/89877471
+preload_margin_m: 0

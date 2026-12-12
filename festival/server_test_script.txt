@@ -1,0 +1,216 @@
+# 樱途节日数据包：服务端集成测试（由 festival.servertest 执行，见 docs/festival.md「测试」）
+# 世界：阶段 0 测试场；数据包：用 festival/test_festival.json 生成；另装测试包 sakura_test（skt:*，按段平移车辆）。
+datapack list
+#expect file/sakura_festival
+#expect file/sakura_test
+#include out/festival/test/bake_commands.txt
+kuruma-admin course list
+#expect 绕圈赛
+
+# ---------- 首次进服 ----------
+player Tester spawn at -30 64 -5 facing -90 0 in minecraft:overworld
+#wait 4
+tag Tester list
+#expect sk\.joined
+scoreboard players get Tester sk.ncar
+#expect has 2 \[
+execute if entity @a[name=Tester,gamemode=adventure]
+#expect Test passed
+execute as Tester if items entity @s container.* minecraft:written_book
+#expect Test passed
+execute if entity @a[name=Tester,advancements={sakura:root=true}]
+#expect Test passed
+# 还没发现的地点不能传送
+execute as Tester run trigger sk.go set 101
+#wait 0.5
+execute if entity @a[name=Tester,x=-31,y=63,z=-6,dx=2,dy=3,dz=2]
+#expect Test passed
+
+# ---------- 界面（从控制台直接跑，宏实例化出错会显示在回复里） ----------
+execute as Tester at Tester run function sakura:ui/garage
+#expect Displayed dialog|Running function
+execute as Tester at Tester run function sakura:ui/travel
+execute as Tester at Tester run function sakura:ui/races
+execute as Tester at Tester run function sakura:ui/stats
+execute as Tester at Tester run function sakura:ui/buy_ask {i:7,name:"迅雷 改装跑车",price:45000}
+execute as Tester at Tester run dialog show @s sakura:menu
+#expect Displayed
+execute as Tester at Tester run dialog show @s sakura:welcome
+#expect Displayed
+execute as Tester run trigger sk.menu set 2
+#expect Triggered
+#wait 0.3
+data get storage sakura:ui actions[0]
+#expect sk.car set 1
+
+# ---------- 领车 ----------
+execute as Tester run trigger sk.car set 1
+#wait 1
+execute as Tester if predicate sakura:in_car
+#expect Test passed
+execute if entity @e[type=kurumamod:car,tag=sk.car,x=-21,y=63,z=14,dx=2,dy=3,dz=2]
+#expect Test passed
+data get entity @e[type=kurumamod:car,tag=sk.car,limit=1] CarId
+#expect sakura_cars:inaho
+execute as Tester run trigger sk.car set 2
+#wait 1
+execute store result score #c skt if entity @e[type=kurumamod:car,tag=sk.car]
+scoreboard players get #c skt
+#expect has 1 \[
+data get entity @e[type=kurumamod:car,tag=sk.car,limit=1] CarId
+#expect sakura_cars:miyako
+execute as Tester run trigger sk.car set 7
+#wait 0.5
+data get entity @e[type=kurumamod:car,tag=sk.car,limit=1] CarId
+#expect sakura_cars:miyako
+
+# ---------- 冲刺赛 + 测速点 + 区间测速（2.5 格/tick = 180 km/h） ----------
+execute as Tester on vehicle run tp @s 5.5 65 210.5 -90 0
+#wait 7
+scoreboard players get Tester sk.rst
+#expect has 3 \[
+data modify storage skt:d phases set value [{vx:2.5,vy:0,vz:0,n:270}]
+function skt:next
+#wait 15
+scoreboard players get Tester sk.t.st01
+#expect has 180 \[
+scoreboard players get Tester sk.ts.st01
+#expect has 3 \[
+scoreboard players get Tester sk.z.sz01
+#expect has 1[78][0-9] \[
+scoreboard players get Tester sk.zs.sz01
+#expect has 3 \[
+scoreboard players get Tester sk.rc.r01
+#expect has 1 \[
+scoreboard players get Tester sk.r.r01
+scoreboard players get Tester sk.nstar
+#expect has 6 \[
+scoreboard players get Tester sk.cr
+#expect has 5000 \[
+
+# ---------- 危险标志飞跃 ----------
+# Kuruma 会把被 /tp 抬高的车立刻按回地面，所以飞跃用矿车模拟（测试包把 sakura:in_car 覆盖成「Kuruma 车或矿车」）：
+# 过起跳盒后把矿车抬高 9 格，原版重力让它自己落下，同时每 tick 向前 2.5 格。
+ride Tester dismount
+tp Tester 318.5 65 205.5
+#wait 1
+summon minecraft:minecart 318.5 65 210.5 {Tags:["skt.cart"]}
+ride Tester mount @e[type=minecraft:minecart,tag=skt.cart,limit=1]
+#wait 0.5
+data modify storage skt:d phases set value [{vx:2.5,vy:0,vz:0,n:6},{vx:2.5,vy:9,vz:0,n:1},{vx:2.5,vy:0,vz:0,n:40}]
+function skt:next
+#wait 4
+scoreboard players get Tester sk.j.ds01
+#expect has [1-9][0-9]{2,} \[
+scoreboard players get Tester sk.js.ds01
+#expect has [1-3] \[
+ride Tester dismount
+kill @e[type=minecraft:minecart,tag=skt.cart]
+execute as Tester run trigger sk.car set 2
+#wait 1
+execute as Tester if predicate sakura:in_car
+#expect Test passed
+
+# ---------- 环形赛（2 圈；绕 4 个门） ----------
+execute as Tester on vehicle run tp @s 140.5 65 270.5 -90 0
+#wait 7
+scoreboard players get Tester sk.rst
+#expect has 3 \[
+data modify storage skt:d phases set value [{vx:2,vy:0,vz:0,n:5},{vx:2,vy:0,vz:2,n:20},{vx:-2,vy:0,vz:2,n:20},{vx:-2,vy:0,vz:-2,n:20},{vx:2,vy:0,vz:-2,n:20},{vx:2,vy:0,vz:2,n:20},{vx:-2,vy:0,vz:2,n:20},{vx:-2,vy:0,vz:-2,n:20},{vx:2,vy:0,vz:-2,n:20}]
+function skt:next
+#wait 9
+scoreboard players get Tester sk.rc.r02
+#expect has 1 \[
+scoreboard players get Tester sk.nrace
+#expect has 2 \[
+execute if entity @a[name=Tester,advancements={sakura:all_races=true}]
+#expect Test passed
+
+# ---------- 放弃赛事 ----------
+execute as Tester on vehicle run tp @s 5.5 65 210.5 -90 0
+#wait 4
+scoreboard players get Tester sk.rst
+#expect has 2 \[
+execute as Tester run trigger sk.menu set 8
+#wait 3
+scoreboard players get Tester sk.rst
+#expect has 0 \[
+
+# ---------- 达摩、地点发现、快速旅行 ----------
+ride Tester dismount
+tp Tester -30 64 60
+#wait 1
+tag Tester list
+#expect sk\.d\.d01
+scoreboard players get Tester sk.ndar
+#expect has 1 \[
+tp Tester -30 64 380
+#wait 1
+tag Tester list
+#expect sk\.l\.pad_south
+tp Tester -30 64 -5
+#wait 0.5
+execute as Tester run trigger sk.go set 101
+#wait 0.5
+execute if entity @a[name=Tester,x=-21,y=63,z=379,dx=2,dy=3,dz=2]
+#expect Test passed
+execute as Tester run trigger sk.go set 201
+#wait 0.5
+execute if entity @a[name=Tester,x=4,y=64,z=209,dx=2,dy=3,dz=2]
+#expect Test passed
+execute as Tester run trigger sk.car set 1
+#wait 0.5
+execute as Tester run trigger sk.go set 1
+#wait 1.5
+execute as Tester if predicate sakura:in_car
+#expect Test passed
+execute if entity @e[type=kurumamod:car,tag=sk.car,x=-21,y=63,z=14,dx=2,dy=3,dz=2]
+#expect Test passed
+
+# ---------- 解锁新车 ----------
+scoreboard players set Tester sk.cr 50000
+execute as Tester run trigger sk.buy set 7
+#wait 0.5
+execute as Tester run trigger sk.buyok set 7
+#wait 1
+tag Tester list
+#expect sk\.c\.sakura_cars\.jinrai
+scoreboard players get Tester sk.cr
+#expect has 5000 \[
+data get entity @e[type=kurumamod:car,tag=sk.car,limit=1] CarId
+#expect sakura_cars:jinrai
+
+# ---------- 展示车：被清掉后会补回来；玩家坐不上去 ----------
+execute store result score #c skt if entity @e[type=kurumamod:car,tag=sk.show]
+scoreboard players get #c skt
+#expect has 3 \[
+kill @e[type=kurumamod:car,tag=sk.show]
+#wait 6
+execute store result score #c skt if entity @e[type=kurumamod:car,tag=sk.show]
+scoreboard players get #c skt
+#expect has 3 \[
+ride Tester dismount
+ride Tester mount @e[type=kurumamod:car,tag=sk.show,limit=1,sort=nearest]
+#wait 0.6
+execute as Tester if predicate sakura:in_car
+#reject Test passed
+
+# ---------- 车库交互实体（右键） ----------
+data modify storage sakura:ui credits set value -1
+tp Tester -36.5 64 5.5 90 15
+#wait 0.3
+player Tester use once
+#wait 0.6
+data get storage sakura:ui credits
+#reject -1
+
+# ---------- 重新进服 ----------
+player Tester kill
+#wait 1
+player Tester spawn at -30 64 -5 facing -90 0 in minecraft:overworld
+#wait 1.5
+scoreboard players get Tester sk.left
+#expect has 0 \[
+execute if entity @a[name=Tester,advancements={sakura:first_car=true,sakura:first_trap=true,sakura:three_stars=true,sakura:first_zone=true,sakura:first_jump=true,sakura:daruma_1=true,sakura:collector=false}]
+#expect Test passed
+function sakura:load

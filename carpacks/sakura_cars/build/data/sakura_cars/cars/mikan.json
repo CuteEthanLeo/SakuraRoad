@@ -1,0 +1,56 @@
+{
+  "_comment": "660cc 三缸涡轮（64 PS）、前驱、4 挡自动、软悬挂、车身高，过弯会明显侧倾。转弯半径很小，窄路王者。",
+  "order": 70,
+  "values": {
+    "wheel_base": 2.94,
+    "track_width": 1.56,
+    "wheel_radius": 0.336,
+    "mass": 920.0,
+    "weight_distribution": 0.58,
+    "stroke": 0.2,
+    "static_sag": 0.45,
+    "body_clearance": 0.18,
+    "front_anti_roll": 1400.0,
+    "rear_anti_roll": 700.0,
+    "front_bump_damping": 0.4,
+    "front_rebound_damping": 0.75,
+    "rear_bump_damping": 0.4,
+    "rear_rebound_damping": 0.75,
+    "friction": 0.92,
+    "tire_falloff": 0.08,
+    "peak_torque": 70.0,
+    "peak_torque_rpm": 3000.0,
+    "peak_power_rpm": 6000.0,
+    "idle_rpm": 850.0,
+    "redline_rpm": 7000.0,
+    "engine_inertia": 0.08,
+    "engine_brake": 30.0,
+    "gear_count": 4,
+    "first_gear": 3.6,
+    "top_gear": 0.95,
+    "shift_time": 0.4,
+    "drive_layout": 0,
+    "abs": 0.7,
+    "traction_control": 0.7,
+    "rolling_resistance": 0.17,
+    "drag_area": 1.35,
+    "_comment_steer": "最大转角 40° = 0.70 rad",
+    "max_steer": 0.7,
+    "steer_rate": 0.3
+  },
+  "default_parts": {
+    "wheel": "sakura_cars:steel_wheel_white",
+    "tire": {
+      "part": "kurumamod:tire_normal",
+      "removable": true
+    },
+    "turbo": {
+      "part": "kurumamod:turbo_stock",
+      "removable": true
+    },
+    "plate": {
+      "part": "kurumamod:plate_jp_kei",
+      "removable": true
+    }
+  }
+}

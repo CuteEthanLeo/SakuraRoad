@@ -1,0 +1,14 @@
+execute if score @s sk.buy matches 1 if entity @s[tag=sk.c.sakura_cars.inaho] run function sakura:garage/spawn {i:1,id:"sakura_cars:inaho"}
+execute if score @s sk.buy matches 1 unless entity @s[tag=sk.c.sakura_cars.inaho] run function sakura:ui/buy_ask {i:1,name:"稻穗 轻卡",price:0}
+execute if score @s sk.buy matches 2 if entity @s[tag=sk.c.sakura_cars.miyako] run function sakura:garage/spawn {i:2,id:"sakura_cars:miyako"}
+execute if score @s sk.buy matches 2 unless entity @s[tag=sk.c.sakura_cars.miyako] run function sakura:ui/buy_ask {i:2,name:"都 出租车",price:0}
+execute if score @s sk.buy matches 3 if entity @s[tag=sk.c.sakura_cars.mikan] run function sakura:garage/spawn {i:3,id:"sakura_cars:mikan"}
+execute if score @s sk.buy matches 3 unless entity @s[tag=sk.c.sakura_cars.mikan] run function sakura:ui/buy_ask {i:3,name:"蜜柑 厢式轻自动车",price:6000}
+execute if score @s sk.buy matches 4 if entity @s[tag=sk.c.sakura_cars.tabiji] run function sakura:garage/spawn {i:4,id:"sakura_cars:tabiji"}
+execute if score @s sk.buy matches 4 unless entity @s[tag=sk.c.sakura_cars.tabiji] run function sakura:ui/buy_ask {i:4,name:"旅路 旅行车",price:26000}
+execute if score @s sk.buy matches 5 if entity @s[tag=sk.c.kurumamod.car] run function sakura:garage/spawn {i:5,id:"kurumamod:car"}
+execute if score @s sk.buy matches 5 unless entity @s[tag=sk.c.kurumamod.car] run function sakura:ui/buy_ask {i:5,name:"Kuruma 原厂跑车",price:30000}
+execute if score @s sk.buy matches 6 if entity @s[tag=sk.c.sakura_cars.hayate] run function sakura:garage/spawn {i:6,id:"sakura_cars:hayate"}
+execute if score @s sk.buy matches 6 unless entity @s[tag=sk.c.sakura_cars.hayate] run function sakura:ui/buy_ask {i:6,name:"疾风 拉力掀背",price:38000}
+execute if score @s sk.buy matches 7 if entity @s[tag=sk.c.sakura_cars.jinrai] run function sakura:garage/spawn {i:7,id:"sakura_cars:jinrai"}
+execute if score @s sk.buy matches 7 unless entity @s[tag=sk.c.sakura_cars.jinrai] run function sakura:ui/buy_ask {i:7,name:"迅雷 改装跑车",price:45000}

@@ -1,0 +1,55 @@
+{
+  "_comment": "3.0 水平对置六缸（约 245 PS）、全时四驱 50:50、5 挡自动、舒适悬挂。什么路都能稳稳地跑。",
+  "order": 60,
+  "values": {
+    "wheel_base": 3.2,
+    "track_width": 1.8,
+    "wheel_radius": 0.38,
+    "mass": 1500.0,
+    "weight_distribution": 0.56,
+    "stroke": 0.24,
+    "static_sag": 0.42,
+    "body_clearance": 0.2,
+    "front_anti_roll": 3200.0,
+    "rear_anti_roll": 2000.0,
+    "front_bump_damping": 0.5,
+    "front_rebound_damping": 0.95,
+    "rear_bump_damping": 0.5,
+    "rear_rebound_damping": 0.95,
+    "friction": 1.0,
+    "tire_falloff": 0.06,
+    "peak_torque": 300.0,
+    "peak_torque_rpm": 4400.0,
+    "peak_power_rpm": 6600.0,
+    "idle_rpm": 750.0,
+    "redline_rpm": 7200.0,
+    "engine_inertia": 0.22,
+    "engine_brake": 60.0,
+    "gear_count": 5,
+    "first_gear": 3.5,
+    "top_gear": 0.75,
+    "shift_time": 0.3,
+    "drive_layout": 2,
+    "torque_split": 0.5,
+    "center_diff_lock": 0.25,
+    "diff_lock_ratio": 0.2,
+    "abs": 0.8,
+    "traction_control": 0.6,
+    "rolling_resistance": 0.15,
+    "drag_area": 0.82,
+    "_comment_steer": "最大转角 35.5° = 0.62 rad",
+    "max_steer": 0.62,
+    "steer_rate": 0.22
+  },
+  "default_parts": {
+    "wheel": "sakura_cars:touring_wheel",
+    "tire": {
+      "part": "kurumamod:tire_normal",
+      "removable": true
+    },
+    "plate": {
+      "part": "kurumamod:plate_jp_private",
+      "removable": true
+    }
+  }
+}

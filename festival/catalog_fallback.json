@@ -1,0 +1,8 @@
+{
+  "_comment": "临时车辆目录：原创车包的 carpacks/sakura_cars/catalog.json 生成前，数据包生成器用这份做测试。",
+  "cars": [
+    {"id": "sakura_cars:inaho", "names": {"zh_cn": "稻穗 轻卡", "en_us": "Inaho Kei Truck", "ja_jp": "稲穂 軽トラ"}, "class": "D", "price": 0},
+    {"id": "sakura_cars:miyako", "names": {"zh_cn": "都 出租车", "en_us": "Miyako Taxi", "ja_jp": "都 タクシー"}, "class": "D", "price": 0},
+    {"id": "sakura_cars:hayate", "names": {"zh_cn": "疾风 拉力掀背", "en_us": "Hayate Rally Hatch", "ja_jp": "疾風 ラリーハッチ"}, "class": "B", "price": 20000}
+  ]
+}

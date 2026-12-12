@@ -1,0 +1,57 @@
+{
+  "body": {
+    "model": "sakura_cars:models/entity/inaho.obj",
+    "texture": "sakura_cars:textures/entity/inaho_white.png"
+  },
+  "_comment": "稻穗 INAHO 轻卡（樱途原创）。网格按实车 ×1.2 建，轴距与诸元 wheel_base 一致，所以不写 designWheelBase。",
+  "_designRideHeight": "静止时底盘基准面高度 = 剩余行程 stroke×(1−static_sag) + 轮胎半径",
+  "designRideHeight": 0.468,
+  "seat": [
+    0.4,
+    0.0,
+    -0.86
+  ],
+  "shadowRadius": 1.3,
+  "sounds": {
+    "engine": {
+      "type": "i4",
+      "pitch": 1.32,
+      "load": 1.1
+    },
+    "shift": {
+      "pitch": 1.1
+    }
+  },
+  "paints": [
+    {
+      "id": "white",
+      "name": "paint.sakura_cars.inaho.white",
+      "texture": "sakura_cars:textures/entity/inaho_white.png",
+      "swatch": "#EEEFEB"
+    },
+    {
+      "id": "silver",
+      "name": "paint.sakura_cars.inaho.silver",
+      "texture": "sakura_cars:textures/entity/inaho_silver.png",
+      "swatch": "#B2B8BE"
+    },
+    {
+      "id": "sky",
+      "name": "paint.sakura_cars.inaho.sky",
+      "texture": "sakura_cars:textures/entity/inaho_sky.png",
+      "swatch": "#84BEE2"
+    },
+    {
+      "id": "sakura",
+      "name": "paint.sakura_cars.inaho.sakura",
+      "texture": "sakura_cars:textures/entity/inaho_sakura.png",
+      "swatch": "#F3B0C6"
+    },
+    {
+      "id": "matcha",
+      "name": "paint.sakura_cars.inaho.matcha",
+      "texture": "sakura_cars:textures/entity/inaho_matcha.png",
+      "swatch": "#76964C"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "wheel": {
+    "model": "sakura_cars:models/entity/dish_wheel.obj",
+    "texture": "sakura_cars:textures/entity/dish_wheel_black.png",
+    "scale": [
+      0.92,
+      1.0,
+      1.0
+    ]
+  }
+}
